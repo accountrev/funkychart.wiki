@@ -75,14 +75,14 @@ All errors like this should be reported to me **as soon as possible**. This is t
 You can report it in the Issues tab on this repo, or DM me on Discord (**accountrevived#0686**) and I will reply to you ASAP.
 <br><br>
 # GUI
-## When I play a chart, there are no notes and the timer is set to 0:00!
+## No Audio / When I play a chart, there are no notes and the timer is set to 0:00!
 This is a very common issue, and usually the fault here is the person converting it (sorry, but it's true!).<br><br>
 **There are various reasons this can happen:**
 ### 1. Forgetting to put the audio file in.
 When you load a chart, the GUI tries to find the actual audio file that is connected with the chart. If such file does not exist, it will not load anything at all, resulting in this issue.
 
 On Synapse X, this issue can be shown with no notes playing and the timer setting to 0:00.<br>
-On Krnl, you may get no effects whatsoever, because the executor encountered an error.<br><br>
+On Krnl, you may get no effects whatsoever, but the GUI will give you an error ("Load a song first you dummy!").<br><br>
 To fix this, you need to put the audio file inside of FunkyChart/Audio folder in order for it to recognize your audio.
 ### 2. Changing the audio filename
 Maybe you have done this out of habit, but you may have accidentally renamed the audio file to something else.<br>
@@ -133,5 +133,9 @@ Your only solution may be to turn on **Prevent Error Lag** in the Options menu, 
 
 > At some point during development, there was a point during playing where if you were not inside a stage's hitbox, a massive spam of error will clog the developer console and your game will lag massively. This is intended as Funky Friday is trying to load a background, and the game believes you are inside a stage hitbox.<br>![image](https://user-images.githubusercontent.com/55156874/162332919-074fdff6-e704-4568-a8a8-18d7a97ae06f.png)![image](https://user-images.githubusercontent.com/55156874/162333322-d4b59605-cb8c-4745-9c44-623fbabd918d.png)<br>
 Checking the box fixes this and prevents the lag from happening by **teleporting** you to a stage before loading the chart. The chart still works if you press "Play Chart" without Prevent Error Lag, but it is recommended to be near a stage when doing this.
+## "Load a song first you dummy!"
+This error is common within Krnl users, as this pops up when your press Play Chart.<br>
+The real reason this pops up because there is no audio file loaded in the GUI.<br><br>
+Please refer to the "No Audio / When I play a chart, there are no notes and the timer is set to 0:00!" section of this page.
 ## I have an issue that's not on here!
 If you have any questions or issues, you can report it in the Issues tab on this repo, or DM me on Discord (**accountrevived#0686**) and I will reply to you ASAP.
